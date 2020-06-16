@@ -1,0 +1,6 @@
+Welcome to the gamejam_01 wiki!
+
+Gaea,é um mundo medieval habitado por humanos, que vivem dispersos ao redor do mundo organizados em tribos e vilas, seu mito religioso principal é o equilíbrio entre as forças da ordem e do caos.
+* a ordem e representada por gaia, a deusa terra mae, originaria da vida e entidade que ordena nos ritmos e ciclos.
+* o caos é uma entidade inconsciente, representação mais direta das mudanças, aleatoriedades e sentimentos confusos dos humanos e demais seres.
+* os humanos pouco acreditam em Magia, mesmo com a lenda de que a cada mil anos, as estrelas se alinham com os grandes pilares e o equilíbrio entre ordem e caos deve ser restaurado ao seu estado natural. pouco sabem que os humanos, que por serem tanto ordem quanto caos, tem a capacidade de influenciar a relação de equilibrio entre as duas forças. e justamente num periodo de grandes conflitos, onde a guerra e a ganancia reinavam sobre os humanos, que o acidente do ritual de equilibrio aconteceu, as forças do caos sobrepujaram a ordem e assim se deu o surgimento do personagem principal, que e um avatar de gaea buscando restaurar a ordem e descobrir o seu passado.
